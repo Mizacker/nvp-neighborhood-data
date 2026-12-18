@@ -1,6 +1,6 @@
-# NVP+ Neighborhood Data
+# Neighborhood Value Plus Boundary Data
 
-**I built the neighborhood data for Neighborhood Value Plus (NVP+): boundary shapes for 150+ neighborhoods across Oregon and Washington in a spatial database, starting with one clean list of Portland's 33 official neighborhoods matched to the city's own data.**
+**I built the neighborhood data for Neighborhood Value Plus: boundary shapes for 150+ neighborhoods across Oregon and Washington in a spatial database, starting with one clean list of Portland's 33 official neighborhoods matched to the city's own data.**
 
 ![Glide](https://img.shields.io/badge/Glide-app_data-111111)
 ![Supabase](https://img.shields.io/badge/Supabase-PostGIS-3FCF8E?logo=supabase&logoColor=white)
@@ -14,7 +14,7 @@
 
 ## The problem
 
-NVP+ organizes everything by neighborhood: services unlock when enough neighbors in one area subscribe, and reports, votes and competitions are all local. The app's neighborhood names had drifted from the city's official list, so the same neighborhood could be spelled differently in different tables. Any feature that joins those tables by neighborhood would quietly miss records.
+Neighborhood Value Plus organizes everything by neighborhood: services unlock when enough neighbors in one area subscribe, and reports, votes and competitions are all local. The app's neighborhood names had drifted from the city's official list, so the same neighborhood could be spelled differently in different tables. Any feature that joins those tables by neighborhood would quietly miss records.
 
 ## What I did
 
@@ -31,7 +31,7 @@ The result: one consistent list of 33 neighborhoods, matching the city's own dat
 ### 2. Loaded the boundary shapes
 
 - Started with Portland: pulled the boundaries from the City of Portland's public boundary map service as GeoJSON, filtered them to the 33 official neighborhoods, and loaded them into Supabase with PostGIS.
-- Expanded the boundary data to 150+ neighborhoods across Oregon and Washington as NVP+ grew.
+- Expanded the boundary data to 150+ neighborhoods across Oregon and Washington as Neighborhood Value Plus grew.
 
 ```mermaid
 flowchart LR
