@@ -1,5 +1,3 @@
-# nvp-neighborhood-data
-Neighborhood boundary data behind NVP+: 150+ neighborhoods in a PostGIS database, starting with Portland's 33 official neighborhoods matched to city data.
 # NVP+ Neighborhood Data
 
 **I built the neighborhood data for Neighborhood Value Plus (NVP+): boundary shapes for 150+ neighborhoods across Oregon and Washington in a spatial database, starting with one clean list of Portland's 33 official neighborhoods matched to the city's own data.**
